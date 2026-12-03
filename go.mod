@@ -1,3 +1,3 @@
-module github.com/kikihakiem/tailwindcss-go
+module github.com/aitorcas23/tailwindcss-go
 
 go 1.25.5
